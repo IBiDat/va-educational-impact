@@ -53,7 +53,7 @@ CENTROS_IDS_MAP = {
     "IES Ramiro de Maeztu (Madrid)":                  "RamiroMaeztu",
     "IES Laguna de Joatzel (Getafe)":                 "Laguna",
     "Colegio Jesús María - García Noblejas (Madrid)": "JesusMaria",
-    "IES José García Nieto (Las Rozas)":              "GarciaNieto",
+    "IES José García Nieto (Las Rozas)":              "JoseGarciaNieto",
 }
 
 ###########################################################################################
